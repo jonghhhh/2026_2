@@ -26,7 +26,11 @@
 .chip small{font-weight:500;color:var(--ink-soft)}
 .chip.new{box-shadow:0 0 0 2px #a4303f inset}
 .taxlegend{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--ink-soft);margin:4px 0 0}
-@media (max-width:700px){.taxmap{grid-template-columns:1fr}}
+.life{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.life div{border:1px solid var(--border);border-radius:10px;padding:9px 12px;background:#fff;font-size:14px;line-height:1.55}
+.life div b{color:var(--navy)}
+.life div span{display:block;font-size:13px;color:var(--ink-soft)}
+@media (max-width:700px){.taxmap,.life{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -54,7 +58,7 @@
 
     <div class="sb-label">1부 · 재정의 구조</div>
     <a href="#s2"><span class="n">02</span><span>정부는 왜 돈을 쓰나</span></a>
-    <a href="#s3"><span class="n">03</span><span>나라 살림의 세 지갑</span></a>
+    <a href="#s3"><span class="n">03</span><span>세 지갑과 기금</span></a>
     <a href="#s4"><span class="n">04</span><span>세금 지도 2026</span></a>
 
     <div class="sb-label">2부 · 뉴스의 숫자</div>
@@ -63,9 +67,9 @@
     <a href="#s7"><span class="n">07</span><span>예산의 1년</span></a>
 
     <div class="sb-label">3부 · 재정의 성적표</div>
-    <a href="#s8"><span class="n">08</span><span>소득은 세 번 바뀜</span></a>
+    <a href="#s8"><span class="n">08</span><span>가계부와 정부가 주는 돈</span></a>
     <a href="#s9"><span class="n">09</span><span>보도자료② 가계동향조사</span></a>
-    <a href="#s10"><span class="n">10</span><span>격차를 재는 지표</span></a>
+    <a href="#s10"><span class="n">10</span><span>재분배 성적표</span></a>
 
     <div class="sb-label">마무리</div>
     <a href="#s11"><span class="n">11</span><span>보도자료와 통계</span></a>
@@ -89,11 +93,6 @@
     <div class="eyebrow">PART 5. 경제 주체 — 가계·기업·정부 · 14주차</div>
     <h1>정부가 걷고 쓴 돈은<br>격차를 얼마나 줄였나</h1>
     <div class="sub">정부재정과 소득분배 — 세금에서 지니계수까지</div>
-    <div class="hero-facts">
-      <span>12/2(수) · 12/7(월)</span>
-      <span>정경대 309</span>
-      <span>보도자료: 월간 재정동향 11월호 · 가계동향조사 3분기</span>
-    </div>
   </div>
 </header>
 
@@ -250,17 +249,56 @@
     <tbody>
       <tr><td><b>일반회계</b></td><td>정부의 기본 살림. 세금으로 운영</td><td>국방·교육·복지·치안</td><td><b>강함</b> — 예산안 심의·의결</td></tr>
       <tr><td><b>특별회계</b></td><td>특정 사업용 분리 지갑</td><td>교통시설, 농어촌구조개선</td><td>중간</td></tr>
-      <tr><td><b>기금</b></td><td>특정 목적 자금. 보험료·기여금으로 조달</td><td><b>국민연금·고용보험·산재보험</b> 등</td><td><b>약함</b> — 운용계획 제출 위주</td></tr>
+      <tr><td><b>기금</b></td><td>특정 목적 자금. 보험료·부담금·출연금 등으로 조성, 쌓아 두고 굴림</td><td><b>국민연금·고용보험·주택도시기금</b> 등</td><td><b>약함</b> — 기금운용계획 심의, 변경 재량 큼</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="cite">비유 — 일반회계 = 생활비 통장, 특별회계 = 목적 적금, 기금 = 따로 모아 굴리는 곗돈</p>
+
+  <h3>중앙정부 기금 — 네 갈래</h3>
+  <p>중앙정부 기금은 2026년 초 기준 <b>67개</b>. 2026년 12월 <b>미래대응기금</b>(162조 원 규모) 신설로 하나 더 늘어남. 성격에 따라 넷으로 나눔.</p>
+  <div class="tw">
+  <table>
+    <thead><tr><th style="width:17%">유형</th><th style="width:30%">무슨 돈</th><th>대표 기금 · 생활 속 사례</th></tr></thead>
+    <tbody>
+      <tr><td><b>사회보험성</b></td><td>가입자 보험료로 쌓아 나중에 연금·급여로 돌려줌</td><td>국민연금·공무원연금·사학연금·군인연금·고용보험·산재보험 — <b>월급 명세서의 공제 항목</b></td></tr>
+      <tr><td><b>사업성</b></td><td>특정 정책 사업용. 부담금·출연금·청약저축 등으로 조성</td><td><b>주택도시기금</b>(청약통장 돈 → 디딤돌·버팀목 대출, 공공임대), 복권기금(복권 판매수익), 국민건강증진기금(담배 부담금), 관광진흥개발기금(출국납부금), 방송통신발전기금, 문화예술진흥기금, <b>미래대응기금</b>(초과세수 등)</td></tr>
+      <tr><td><b>계정성</b></td><td>정부 안의 돈을 모으고 나눠 주는 창구</td><td><b>공공자금관리기금</b> — 국고채 발행 자금을 모아 다른 회계·기금에 빌려줌. 공적자금상환기금</td></tr>
+      <tr><td><b>금융성</b></td><td>보증·보험으로 금융시장 지원</td><td>신용보증기금·기술보증기금(중소기업 대출 보증), 무역보험기금, 외국환평형기금(환율 방어 → 15주차)</td></tr>
     </tbody>
   </table>
   </div>
 
-  <div class="box key">
-    <span class="bt">왜 중요한가 — 05절의 열쇠</span>
+  <div class="case">
+    <div class="case-h"><span class="k">사례</span><span class="t">내 청약통장 돈은 어디로 가나 — 주택도시기금</span></div>
+    <div class="case-b">
+      <ul style="margin:0">
+        <li>주택청약종합저축에 넣은 돈 → <b>주택도시기금</b>으로 모임(국토교통부 운용)</li>
+        <li>→ 신혼부부·청년의 <b>디딤돌(구입)·버팀목(전세) 대출</b>, 공공임대주택 건설 자금으로 나감</li>
+        <li>내 저축이 남의 전세대출이 되는 구조 — 11주차 부동산·가계부채와 연결. "기금 고갈", "대출 조이기" 기사가 나오는 이유</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>사회보험성 기금과 관리재정수지 — 05절의 열쇠</h3>
+  <div class="tw">
+  <table>
+    <thead><tr><th style="width:22%">기금</th><th style="width:28%">무엇을 줌</th><th style="width:22%">관리재정수지 계산</th><th>읽는 법</th></tr></thead>
+    <tbody>
+      <tr><td><b>국민연금</b></td><td>노령·장애·유족연금</td><td>제외</td><td rowspan="4"><b>지금은 흑자</b>(보험료 &gt; 지급) → 그대로 두면 정부 살림이 좋아 보임 → <b>빼고 계산</b> = 관리재정수지. 9월 누계 이 넷의 흑자 52.4조</td></tr>
+      <tr><td><b>사학연금</b></td><td>사립학교 교직원 연금</td><td>제외</td></tr>
+      <tr><td><b>고용보험</b></td><td>실업급여(구직급여)·육아휴직급여</td><td>제외</td></tr>
+      <tr><td><b>산재보험</b></td><td>일하다 다친 사람 치료·보상</td><td>제외</td></tr>
+      <tr><td>공무원연금 · 군인연금</td><td>공무원·군인 연금</td><td>포함</td><td>이미 적자 → 정부가 세금으로 메움. 미래 지급분은 <b>국가부채</b>의 연금충당부채</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="box warn">
+    <span class="bt">헷갈리기 쉬운 것 — 건강보험은 기금이 아님</span>
     <ul style="margin-bottom:0">
-      <li>국민연금 등 <b>사회보장성 기금</b>은 지금 보험료를 걷어 <b>나중에 연금으로 돌려줄 돈</b></li>
-      <li>그래서 지금 쌓이는 흑자를 정부 살림 흑자로 치면 <strong>실제보다 좋아 보임</strong> → 이것을 빼고 본 것이 <b>관리재정수지</b></li>
-      <li>규모는 수백조인데 국회·언론 감시가 가장 약한 지갑 — 기금 운용은 예산만큼 보도되지 않음</li>
+      <li>국민건강보험·노인장기요양보험은 <b>공단이 따로 운영</b>(정부 기금 아님) → 「월간 재정동향」 수지에 안 잡힘</li>
+      <li>기금은 수백조 규모인데 <b>국회·언론 감시가 가장 약한 지갑</b> — 국민연금 수익률 외에는 거의 보도되지 않음. 미래대응기금 신설 때 "기금운용계획 변경 한도(30% → 20%)"가 쟁점이 된 이유</li>
     </ul>
   </div>
 </section>
@@ -348,6 +386,24 @@
     <span><span class="chip i">주황</span> 간접세</span>
     <span><span class="chip p">초록</span> 목적세</span>
     <span><span class="chip d new">붉은 테</span> 2026년 변경</span>
+  </div>
+
+  <h3>내 생활 속 세금 — 장면으로 찾기</h3>
+  <div class="life">
+    <div><b>아르바이트 월급</b><span>소득세 + 지방소득세(소득세의 10%). 국민연금·건강보험료는 세금이 아닌 사회보험료</span></div>
+    <div><b>카페 커피 · 편의점 과자</b><span>부가가치세 10%(가격에 포함, 영수증의 "부가세")</span></div>
+    <div><b>은행 예금 이자</b><span>이자소득세 14% + 지방소득세 1.4% = 15.4% 원천징수</span></div>
+    <div><b>맥주 · 소주</b><span>주세 + 교육세 + 부가가치세</span></div>
+    <div><b>담배 한 갑</b><span>담배소비세 + 지방교육세 + 개별소비세 + 부가세 + 국민건강증진부담금 등 여러 겹</span></div>
+    <div><b>주유소 휘발유</b><span>교통·에너지·환경세 + 교육세 + 주행분 자동차세 + 부가세. 유류세 인하 기사의 대상</span></div>
+    <div><b>자동차 사고 · 가지고 있기</b><span>살 때 개별소비세·취득세 / 매년 자동차세</span></div>
+    <div><b>집 사고 · 가지고 있기</b><span>살 때 취득세 / 매년 재산세(비싸면 종합부동산세) / 팔 때 양도소득세</span></div>
+    <div><b>주식 팔 때</b><span>증권거래세(코스피는 + 농어촌특별세). 배당 받으면 배당소득세</span></div>
+    <div><b>해외 직구</b><span>일정 금액 넘으면 관세 + 부가가치세 → 15주차</span></div>
+    <div><b>복권 당첨 · 경마</b><span>당첨금에 소득세(기타소득) / 경마·경륜 매출에 레저세</span></div>
+    <div><b>부모님께 돈 받으면 · 물려받으면</b><span>살아계실 때 증여세 / 돌아가신 뒤 상속세</span></div>
+    <div><b>회사가 돈을 벌면</b><span>법인세 + 지방소득세(법인분). 반도체 호황 → 06절 세수</span></div>
+    <div><b>매년 8월 주소지에서</b><span>주민세(개인분) — 금액은 작지만 모든 세대주가 냄</span></div>
   </div>
 
   <div class="tw">
@@ -518,8 +574,9 @@
     <span class="bt">최신 사례 — 2027년 예산(2026.12.2 국회 통과)</span>
     <ul style="margin-bottom:0">
       <li><b>총지출 825조 원</b> — 2026년 본예산(727.9조)보다 <b>13.3% 증가</b></li>
-      <li>정부안 820.9조에서 국회가 20.7조 깎고 24.9조 늘려 <b>4.1조 순증</b></li>
+      <li>정부안 820.9조에서 국회가 6.2조 깎고 10.3조 늘려 <b>4.1조 순증</b>(역대 최대 순증)</li>
       <li>총수입 881.7조, 관리재정수지 적자 7.8조(GDP 대비 0.2%), 국가채무 1,509.5조(GDP 대비 48.0%)</li>
+      <li><b>미래대응기금 162조 원 신설</b> — 초과세수 등을 쌓아 재정위기 대응·미래 투자·국채 상환에 씀(03절 사업성 기금)</li>
       <li>법정기한 <b>2년 연속 준수</b> — 기한을 넘기는 것이 오히려 일상이었기에 기사가 됨</li>
     </ul>
   </div>
@@ -536,9 +593,9 @@
 
 <!-- ───────── 08 ───────── -->
 <section id="s8">
-  <h2><span class="num">08</span>소득은 세 번 바뀜 — 번 돈 · 쓸 수 있는 돈 · 남는 돈</h2>
+  <h2><span class="num">08</span>가계부로 보는 재정 — 정부가 걷는 돈, 주는 돈</h2>
   <div class="h2rule"></div>
-  <p class="lede">재정의 세 번째 일, <strong>재분배</strong>의 결과를 잼. 출발점은 가계부. 「가계동향조사」 2026년 3분기 <b>가구당 월평균</b> 실제 숫자로 봄.</p>
+  <p class="lede">재정의 세 번째 일, <strong>재분배</strong>. 정부는 가계에서 <b>걷고</b>(세금·보험료) 가계에 <b>줌</b>(연금·수당). 출발점은 가계부. 「가계동향조사」 2026년 3분기 <b>가구당 월평균</b> 실제 숫자로 봄.</p>
 
   <div class="info">
     <div class="info-h"><div class="t">한 가구의 한 달 — 548만 원은 어디로 가나</div></div>
@@ -571,15 +628,45 @@
     </div>
   </div>
 
-  <h3>재분배를 재는 세 단계</h3>
-  <ol class="steps">
-    <li><b>시장소득 — 스스로 번 돈</b>
-      근로·사업·재산소득 + 가족 간 주고받은 돈(사적이전)</li>
-    <li><b>+ 공적이전소득 − 공적이전지출</b>
-      <strong>더함</strong> 연금·기초연금·각종 수당·실업급여 / <strong>뺌</strong> 세금·연금 보험료·사회보험료</li>
-    <li><b>처분가능소득 — 실제로 쓸 수 있는 돈</b>
-      정부가 걷고 나눠 준 <em>뒤</em>의 소득. 1단계와 3단계의 격차를 비교하면 <strong>재정이 한 일</strong>이 보임 → 10절</li>
-  </ol>
+  <h3>정부가 주는 돈 — 공적이전소득의 얼굴들</h3>
+  <p>위 그림의 <b>이전소득 84.5만 원</b> 중 62.9만 원이 정부에서 온 돈(공적이전소득). 재원과 대상에 따라 세 갈래.</p>
+  <div class="tw">
+  <table>
+    <thead><tr><th style="width:20%">제도</th><th style="width:27%">누가 받나</th><th style="width:27%">얼마 <span class="cite">2026년</span></th><th>재원</th></tr></thead>
+    <tbody>
+      <tr><td colspan="4" style="background:#e8eef5"><b>① 사회보험</b> — 보험료를 낸 사람이 돌려받음</td></tr>
+      <tr><td><b>국민연금</b></td><td>보험료 낸 가입자(노령·장애·유족)</td><td>가입기간·소득에 비례</td><td>국민연금기금</td></tr>
+      <tr><td><b>실업급여</b><br><span class="cite">구직급여</span></td><td>고용보험 가입 후 비자발적 실직자</td><td>이전 임금의 60%(상·하한 있음)</td><td>고용보험기금</td></tr>
+      <tr><td colspan="4" style="background:#fdf6ec"><b>② 공공부조 · 선별 지원</b> — 소득·재산이 기준 이하인 사람에게 세금으로</td></tr>
+      <tr><td><b>기초연금</b></td><td>65세 이상 소득 하위 70%</td><td>단독 최대 월 <b>34만9,700원</b>(부부 55만9,520원)</td><td>세금(국비+지방비)</td></tr>
+      <tr><td><b>장애인연금</b></td><td>18세 이상 저소득 중증장애인</td><td>기초급여(기초연금과 같은 수준) + 부가급여</td><td>세금</td></tr>
+      <tr><td><b>생계급여</b><br><span class="cite">기초생활보장</span></td><td>기준 중위소득 32% 이하 가구</td><td>4인 가구 최대 월 <b>207만8,316원</b>(소득과의 차액)</td><td>세금</td></tr>
+      <tr><td><b>근로장려금</b><br><span class="cite">EITC</span></td><td>일하지만 소득이 낮은 가구</td><td>연 최대 330만 원(맞벌이)</td><td>세금 — 국세청이 주는 "마이너스 세금"</td></tr>
+      <tr><td colspan="4" style="background:#eefaf7"><b>③ 사회수당 · 보편 지원</b> — 소득과 상관없이 조건만 맞으면</td></tr>
+      <tr><td><b>아동수당</b></td><td>만 <b>9세 미만</b> 모든 아동(2026년 8세→9세 확대, 2030년까지 매년 1세씩)</td><td>월 10만 원 + 비수도권·인구감소지역 추가</td><td>세금</td></tr>
+      <tr><td><b>부모급여</b></td><td>0~1세 아동 부모</td><td>0세 월 100만 원, 1세 월 50만 원</td><td>세금</td></tr>
+      <tr><td><b>소비쿠폰</b><br><span class="cite">2025년</span></td><td>전 국민(소득별 차등)</td><td>일회성</td><td>추경(국채 포함) → 09절 기저효과</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="box easy">
+    <span class="bt">사례 — 한 동네 세 가구</span>
+    <ul style="margin-bottom:0">
+      <li><b>혼자 사는 72세 할머니</b>(소득 적음): 기초연금 34.97만 + 국민연금 소액 → 소득의 대부분이 공적이전 → 09절 <b>1분위 소득의 절반 이상이 연금·수당</b>인 이유</li>
+      <li><b>0세·5세 아이를 키우는 맞벌이 부부</b>: 부모급여 100만 + 아동수당 10만 — 소득과 무관하게 받음. 대신 월급에서 소득세·보험료가 나감</li>
+      <li><b>실직한 40대</b>: 고용보험 실업급여 — 낸 보험료를 위기 때 돌려받는 구조(02절 자동안정화)</li>
+    </ul>
+  </div>
+
+  <div class="box key">
+    <span class="bt">기사 읽기 — 같은 "복지 확대"도 성격이 다름</span>
+    <ul style="margin-bottom:0">
+      <li><b>보편 vs 선별</b>: 아동수당 대상 확대는 보편, 기초연금 인상은 선별 — "퍼주기" 논쟁은 주로 보편 지원을 겨눔</li>
+      <li><b>보험료 vs 세금</b>: 국민연금·실업급여는 기금(보험료), 기초연금·아동수당은 예산(세금) → 재원이 다르면 "고갈" 기사와 "적자" 기사로 갈림</li>
+      <li>이 돈들이 격차를 얼마나 줄였는지는 → <b>10절 재분배 성적표</b></li>
+    </ul>
+  </div>
 </section>
 
 <!-- ───────── 09 ───────── -->
@@ -628,7 +715,20 @@
 <section id="s10">
   <h2><span class="num">10</span>격차를 재는 지표 — 재정의 성적표</h2>
   <div class="h2rule"></div>
-  <p class="lede"><strong>시장소득 격차와 처분가능소득 격차의 차이 = 정부가 줄인 격차.</strong> 2026.12.3 발표된 「가계금융복지조사」(2025년 소득) 실제 값.</p>
+  <p class="lede"><strong>시장소득 격차와 처분가능소득 격차의 차이 = 정부가 줄인 격차.</strong> 측정은 연 1회 「가계금융복지조사」로.</p>
+
+  <h3>재분배를 재는 세 단계 — 「가계금융복지조사」의 계산법</h3>
+  <ol class="steps">
+    <li><b>시장소득 — 스스로 번 돈</b>
+      근로·사업·재산소득 + 가족 간 주고받은 돈(사적이전). 정부 개입 <em>전</em></li>
+    <li><b>+ 공적이전소득 − 공적이전지출</b>
+      <strong>더함</strong> 08절의 연금·기초연금·아동수당·실업급여 등 / <strong>뺌</strong> 세금·연금 보험료·사회보험료</li>
+    <li><b>처분가능소득 — 실제로 쓸 수 있는 돈</b>
+      정부가 걷고 나눠 준 <em>뒤</em>의 소득. 국가데이터처·금융감독원·한국은행이 이 두 소득으로 각각 지니계수·5분위배율·빈곤율을 계산해 <strong>나란히 발표</strong> — 아래 표가 바로 그 결과</li>
+  </ol>
+  <p class="cite">「가계동향조사」(08·09절)도 처분가능소득을 내지만 분기·표본 한계로 분배 판단은 「가계금융복지조사」가 공식 기준</p>
+
+  <h3>2026년 발표 결과 — 2025년 소득 기준(2026.12.3)</h3>
 
   <div class="info">
     <div class="info-h"><div class="t">같은 사회, 세금·이전 전후의 격차</div></div>
